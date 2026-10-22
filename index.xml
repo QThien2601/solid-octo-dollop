@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Moon>
   <Update>
+    <Version>1.0.22102026</Version> 
+    <UpdateLink>1lWTW3T8kOxijQEwki7GUTnY0QeGquTnq</UpdateLink>
+    <Reason>None</Reason>
+  </Update>
+  <Update>
     <Version>1.0.20082026</Version> 
     <UpdateLink>1lWTW3T8kOxijQEwki7GUTnY0QeGquTnq</UpdateLink>
     <Reason>None</Reason>
